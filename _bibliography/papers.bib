@@ -20,22 +20,49 @@
                   state-of-the-art methods including FoundationPose.},
 }
 
-@article{manohar2026mtevent,
-  title        = {Benchmarking Recurrent Event-Based Object Detection for
-                  Industrial Multi-Class Recognition on MTEvent},
-  author       = {Manohar, Lokeshwaran and Roidl, Moritz},
-  journal      = {arXiv preprint arXiv:2603.21787},
+@inproceedings{manohar2026barriers,
+  title        = {Why Event Cameras Are Still Not Widely Used in Industrial Robotics:
+                  A Barrier Analysis for Warehousing Logistics},
+  author       = {Manohar, Lokeshwaran and R{\"o}sner, Karol Piotr and
+                  Rutinowski, J{\'e}r{\^o}me and Kirchheim, Alice},
+  booktitle    = {Logistics Journal: Proceedings},
+  number       = {22},
   year         = {2026},
+  month        = {October},
+  doi          = {10.2195/lj_Proc_manohar_en_202610_01},
+  url          = {https://proc.logistics-journal.de/article/view/1290},
+  pdf          = {https://proc.logistics-journal.de/article/download/1290/1137/10170},
+  selected     = {true},
+  abbr         = {Logistics J.},
+  abstract     = {Event cameras report per-pixel intensity changes asynchronously with microsecond latency,
+                  a high dynamic range and low power consumption, which makes them a natural fit for the
+                  high-speed autonomous mobile robots emerging in warehousing logistics. Despite this fit,
+                  they remain largely absent from documented industrial mobile-robot deployments. This paper
+                  examines the structural reasons for that gap through a barrier analysis along four
+                  dimensions: data availability, tooling and integration maturity, representation
+                  heterogeneity, and application fit.},
+}
+
+@inproceedings{manohar2026mtevent,
+  title        = {Benchmarking Recurrent Event-Based Object Detection for
+                  Industrial Multi-Class Recognition on MTevent},
+  author       = {Manohar, Lokeshwaran and Roidl, Moritz},
+  booktitle    = {Neuromorphic Field Robotics and Automation Workshop, IEEE International
+                  Conference on Robotics and Automation (ICRA)},
+  year         = {2026},
+  month        = {June},
   eprint       = {2603.21787},
   archiveprefix = {arXiv},
   primaryclass = {cs.CV},
-  url          = {https://github.com/FLW-TUDO/ReYOLOv8-MTevent},
+  arxiv        = {2603.21787},
+  url          = {https://arxiv.org/abs/2603.21787},
+  code         = {https://github.com/FLW-TUDO/ReYOLOv8-MTevent},
   selected     = {true},
-  abbr         = {ICRA},
-  abstract     = {We introduce MTEvent, an industrial multi-class event camera dataset, and benchmark
-                  recurrent event-based object detection models for real-time industrial recognition,
-                  demonstrating the advantages of event cameras for high-speed, low-latency perception
-                  in logistics environments.},
+  abbr         = {ICRA-W},
+  abstract     = {Event cameras are attractive for industrial robotics because they provide high temporal
+                  resolution, high dynamic range, and reduced motion blur. However, most event-based object
+                  detection studies focus on outdoor driving scenarios or limited class settings. We benchmark
+                  recurrent event-based object detection for industrial multi-class recognition on MTevent.},
 }
 
 @article{srinivas2021valkyrie,

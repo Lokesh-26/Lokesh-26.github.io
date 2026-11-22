@@ -3,7 +3,7 @@ layout: about
 title: about
 permalink: /
 subtitle: >
-  Research Assistant ·
+  Research Associate ·
   <a href="https://www.tu-dortmund.de" target="_blank">TU Dortmund University</a> ·
   Event-based Perception · 6D Pose Estimation
 
@@ -12,7 +12,7 @@ profile:
   image: prof_pic.jpg
   image_circular: true
   more_info: >
-    <p>Research Assistant, FLW</p>
+    <p>Research Associate, FLW</p>
     <p>TU Dortmund University</p>
     <p>Dortmund, Germany</p>
 
@@ -28,7 +28,7 @@ latest_posts:
   enabled: false
 ---
 
-I am a Research Assistant at the [Lehrstuhl für Förder- und Lagerwesen (FLW)](https://flw.mb.tu-dortmund.de/){:target="_blank"} at TU Dortmund University, where I work on **event-based camera perception** for high-speed object tracking in robotic grasping and logistics scenarios. I support system-level integration of mobile robots, perception modules, and real-time data pipelines in multi-robot logistics environments.
+I am a Research Associate at the [Lehrstuhl für Förder- und Lagerwesen (FLW)](https://flw.mb.tu-dortmund.de/){:target="_blank"} at TU Dortmund University, where I work on **event-based camera perception** for high-speed object tracking in robotic grasping and logistics scenarios. I support system-level integration of mobile robots, perception modules, and real-time data pipelines in multi-robot logistics environments.
 
 My research interests span **event-based vision**, **6D object pose estimation**, **robotic manipulation**, and **real-time perception** for autonomous systems. I have contributed to benchmarking 6D pose estimation for mobile robots ([MR6D, ICCV 2025 Workshop](https://openaccess.thecvf.com/content/ICCV2025W/R6D/papers/Gouda_MR6D_Benchmarking_6D_Pose_Estimation_for_Mobile_Robots_ICCVW_2025_paper.pdf)) and to recurrent event-based object detection for industrial multi-class recognition ([MTEvent, ICRA 2026 Workshop](https://arxiv.org/abs/2603.21787)).
 

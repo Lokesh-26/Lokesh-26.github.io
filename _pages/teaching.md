@@ -30,11 +30,31 @@ I deliver lectures and conduct exercise sessions, guiding students through theor
 
 ## Thesis Supervision
 
-### Multi-Object Tracking with FoundationPose — M.Sc. Thesis
+### Master Theses
+
+#### A Systematic Literature Review of Event-Based Object Detection and Tracking
+
+**Student:** Alexander Rudi  
+**Institution:** TU Dortmund University  
+**Status:** Ongoing, 2026 – 2027 (expected)
+
+#### Towards Robust Event-Based Odometry for Mobile Robots
+
+**Student:** Anantha Prajith Kumar  
+**Institution:** TU Dortmund University  
+**Status:** Ongoing, 2026 – 2027 (expected)
+
+#### Efficient Multi-Object Pose Estimation and Tracking for Real-Time Industrial Robots
 
 **Student:** [Karpaga Ganesh Venkata Krishnan](https://www.linkedin.com/in/karpaga-ganesh-v/){:target="_blank"}  
 **Institution:** TU Dortmund University  
-**Status:** Successfully submitted  
+**Status:** Submitted, 2026  
 **Project page:** [FoundationFastGluePose](https://ganesh8888.github.io/FoundationFastGluePose/){:target="_blank"}
 
 Extended the FoundationPose 6D pose estimation framework to **multi-object tracking** in robotic grasping scenarios. The work built on the single-object pipeline from my own Master's thesis and scaled it to handle multiple objects simultaneously, contributing to the broader research on high-speed robotic perception at FLW, TU Dortmund.
+
+#### Optimization of Pose Estimation and Tracking for Resource-Efficient Edge Devices
+
+**Student:** Sohail Ahamed Syed Ali Shajitha  
+**Institution:** TU Dortmund University  
+**Status:** Submitted, 2026

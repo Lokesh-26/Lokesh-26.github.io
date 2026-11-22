@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started as a **Research Assistant** at the Lehrstuhl für Förder- und Lagerwesen (FLW), TU Dortmund, working on event-based camera perception and the SKALA research project.
+Started as a **Research Associate** at the Lehrstuhl für Förder- und Lagerwesen (FLW), TU Dortmund, working on event-based camera perception and the SKALA research project.
